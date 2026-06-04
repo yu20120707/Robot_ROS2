@@ -1,8 +1,0 @@
-string session_id
-string lift_id
----
-bool success
-string message
-string session_id
-string lift_id
-string status

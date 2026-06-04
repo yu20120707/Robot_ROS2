@@ -1,8 +1,0 @@
-string confirmation_id
-string operator_id
-string reason
----
-bool success
-string message
-string confirmation_id
-string state
